@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AirPay</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>AirPay</h1>
+    <p>Fast Airtime & Data Payments</p>
+  </header>
+
+  <nav>
+    <button onclick="showTab('home')">Home</button>
+    <button onclick="showTab('airtime')">Buy Airtime</button>
+    <button onclick="showTab('settings')">Settings</button>
+  </nav>
+
+  <section id="home" class="tab active">
+    <h2>Welcome 👋</h2>
+    <p>Select a service to continue.</p>
+  </section>
+
+  <section id="airtime" class="tab">
+    <h2>Buy Airtime</h2>
+    <label>Network</label>
+    <select>
+      <option>MTN</option>
+      <option>Glo</option>
+      <option>Airtel</option>
+      <option>9mobile</option>
+    </select>
+
+    <label>Phone Number</label>
+    <input type="tel" placeholder="08012345678" />
+
+    <label>Amount (₦)</label>
+    <input type="number" placeholder="100" />
+
+    <button class="pay-btn" onclick="demoPay()">Pay (Demo)</button>
+  </section>
+
+  <section id="settings" class="tab">
+    <h2>Settings</h2>
+    <label>Theme</label>
+    <select onchange="setTheme(this.value)">
+      <option value="system">System Default</option>
+      <option value="light">Light</option>
+      <option value="dark">Dark</option>
+    </select>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
